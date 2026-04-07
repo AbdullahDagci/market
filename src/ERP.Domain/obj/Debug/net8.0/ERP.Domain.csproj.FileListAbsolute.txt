@@ -1,0 +1,15 @@
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/bin/Debug/net8.0/ERP.Domain.deps.json
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/bin/Debug/net8.0/ERP.Domain.dll
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/bin/Debug/net8.0/ERP.Domain.pdb
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/bin/Debug/net8.0/ERP.Shared.dll
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/bin/Debug/net8.0/ERP.Shared.pdb
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.csproj.AssemblyReference.cache
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.AssemblyInfoInputs.cache
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.AssemblyInfo.cs
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.csproj.CoreCompileInputs.cache
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.csproj.CopyComplete
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.dll
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/refint/ERP.Domain.dll
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ERP.Domain.pdb
+/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/Debug/net8.0/ref/ERP.Domain.dll

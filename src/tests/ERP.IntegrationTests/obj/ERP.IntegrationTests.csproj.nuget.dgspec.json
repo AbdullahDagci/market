@@ -1,0 +1,556 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/abdullah/Desktop/ERTANSA/market/src/tests/ERP.IntegrationTests/ERP.IntegrationTests.csproj": {}
+  },
+  "projects": {
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/ERP.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/ERP.API.csproj",
+        "projectName": "ERP.API",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/ERP.API.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj"
+              },
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/ERP.Infrastructure.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/ERP.Infrastructure.csproj"
+              },
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj"
+              },
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Asp.Versioning.Mvc": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            },
+            "Asp.Versioning.Mvc.ApiExplorer": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            },
+            "AspNetCore.HealthChecks.NpgSql": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Serilog.Enrichers.Environment": {
+              "target": "Package",
+              "version": "[3.0.1, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.1.1, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj",
+        "projectName": "ERP.Application",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj"
+              },
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj"
+              },
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.1.1, )"
+            },
+            "Mapster": {
+              "target": "Package",
+              "version": "[7.4.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj",
+        "projectName": "ERP.Domain",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/ERP.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/ERP.Infrastructure.csproj",
+        "projectName": "ERP.Infrastructure",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/ERP.Infrastructure.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Application/ERP.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.12.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj",
+        "projectName": "ERP.Persistence",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/ERP.Persistence.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Persistence/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj",
+        "projectName": "ERP.Shared",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/ERP.Shared.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/abdullah/Desktop/ERTANSA/market/src/tests/ERP.IntegrationTests/ERP.IntegrationTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/abdullah/Desktop/ERTANSA/market/src/tests/ERP.IntegrationTests/ERP.IntegrationTests.csproj",
+        "projectName": "ERP.IntegrationTests",
+        "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/tests/ERP.IntegrationTests/ERP.IntegrationTests.csproj",
+        "packagesPath": "/Users/abdullah/.nuget/packages/",
+        "outputPath": "/Users/abdullah/Desktop/ERTANSA/market/src/tests/ERP.IntegrationTests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/abdullah/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/ERP.API.csproj": {
+                "projectPath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.API/ERP.API.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentAssertions": {
+              "target": "Package",
+              "version": "[8.9.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Testing": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.14.1, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.4, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[3.1.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.125/libexec/sdk/8.0.125/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "yVQLhRZkUCnNTQcknumPlEOg/yMnUDkM/0ZIf7YY5oQ=",
+  "Source": "ERP.API",
+  "BasePath": "_content/ERP.API",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

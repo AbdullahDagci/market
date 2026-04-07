@@ -1,0 +1,21 @@
+services:
+  erp-api:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "5000:8080"
+    volumes:
+      - ./ERP.API:/src/ERP.API
+      - ./ERP.Application:/src/ERP.Application
+      - ./ERP.Domain:/src/ERP.Domain
+      - ./ERP.Infrastructure:/src/ERP.Infrastructure
+      - ./ERP.Persistence:/src/ERP.Persistence
+      - ./ERP.Shared:/src/ERP.Shared
+
+  postgres:
+    ports:
+      - "5432:5432"
+
+  redis:
+    ports:
+      - "6379:6379"

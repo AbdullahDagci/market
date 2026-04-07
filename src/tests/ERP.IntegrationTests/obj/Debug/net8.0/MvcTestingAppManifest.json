@@ -1,0 +1,8 @@
+{
+  "ERP.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.API",
+  "ERP.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.Application",
+  "ERP.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.Domain",
+  "ERP.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.Infrastructure",
+  "ERP.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.Persistence",
+  "ERP.Shared, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/abdullah\/Desktop\/ERTANSA\/market\/src\/ERP.Shared"
+}

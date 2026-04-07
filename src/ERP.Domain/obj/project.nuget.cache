@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "nyfxI4ibwtIUEXYMzHh/ZFvNi31NuliKWjdVdWkZtSu4hHR5sidC2jSQZlLE5u48ANwKXlSWwxjswkwKhanp3Q==",
+  "success": true,
+  "projectFilePath": "/Users/abdullah/Desktop/ERTANSA/market/src/ERP.Domain/ERP.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/abdullah/.nuget/packages/bcrypt.net-next/4.1.0/bcrypt.net-next.4.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
